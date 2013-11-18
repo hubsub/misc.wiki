@@ -69,6 +69,7 @@
 ### Фансаб
 
 *   Anime Fansub Documentary в пяти частях: [1](http://www.youtube.com/watch?v=IUYlqLlbix0), [2](http://www.youtube.com/watch?v=yoJ_BWQ9Kow), [3](http://www.youtube.com/watch?v=PFu9lh37X34), [4](http://www.youtube.com/watch?v=E8oYz1dP0-k), [5](http://www.youtube.com/watch?v=ED3HAEjKUl0).
+*   [Как (не) стоит переводить Аниме](http://www.youtube.com/watch?v=rS-61tVrd-c&list=PL112DE456A22B09B8),
 
 #### Aegisub
 
