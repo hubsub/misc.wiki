@@ -78,6 +78,9 @@
 *   [ASS Tags](http://docs.aegisub.org/3.0/ASS_Tags/).
 *   [SSA/ASS specs](http://matroska.org/technical/specs/subtitles/ssa.html).
 
+##### Тайпсет
+*   [Туториалы и примеры](http://unanimated.xtreemhost.com/itw/)
+
 ##### Тайминг
 
 *   [Операции с таймингом](http://docs.aegisub.org/3.0/Shift_Times/).
