@@ -79,7 +79,7 @@
 *   [SSA/ASS specs](http://matroska.org/technical/specs/subtitles/ssa.html).
 
 ##### Тайпсет
-*   [Туториалы и примеры](http://unanimated.xtreemhost.com/ts/index.htm)
+*   [Гайды и примеры](http://unanimated.xtreemhost.com/ts/index.htm)
 
 ##### Тайминг
 
