@@ -43,7 +43,7 @@
     *   [Reading list](https://docs.google.com/spreadsheet/lv?key=0Agk2IH0ZXhn7dDNmSW1BVFU5dVgyOHkzWjU4b2l2dkE)
 *   /int/ - [Japanese](http://4chanint.wikia.com/wiki/Japanese).
 *   So you want to learn a language's [japanese](https://sites.google.com/site/soyouwanttolearnalanguage/japanese).
-*   [Slavenica](http://slavenica.com/?s=ja) Умеет во все виды написания Японского. 
+*   [Slavenica](http://slavenica.com/?s=ja) Транслитерятор Японского. 
 
 ##### Словари
 
