@@ -1,5 +1,5 @@
 ### Книги и статьи о переводах
-
+*   [Коллекция книг для переводчиков](http://www.russian-translators.ru/perevodchesky-opit/books/)
 *   [Слово живое и мёртвое](http://www.vavilon.ru/noragal/slovo.html) Норы Галь.
 *   [Высокое искусство](http://flibusta.net/b/143868) Корнея Ивановича Чуковского.
 *   [Дневник наблюдений за редакторами](http://booknik.ru/colonnade/facts/dnevnik-nablyudeniyi-za-redaktorami/).
