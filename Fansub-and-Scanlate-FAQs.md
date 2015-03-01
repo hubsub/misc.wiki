@@ -1,7 +1,7 @@
 ### Книги и статьи о переводах
-*   [Коллекция книг для переводчиков](http://www.russian-translators.ru/perevodchesky-opit/books/)
+*   [Коллекция книг для переводчиков](http://www.russian-translators.ru/perevodchesky-opit/books/).
 *   [Слово живое и мёртвое](http://www.vavilon.ru/noragal/slovo.html) Норы Галь.
-*   [Высокое искусство](http://flibusta.net/b/143868) Корнея Ивановича Чуковского.
+*   [Высокое искусство](http://www.chukfamily.ru/Kornei/Prosa/Vysokoe/vysokoe.htm) Корнея Ивановича Чуковского.
 *   [Дневник наблюдений за редакторами](http://booknik.ru/colonnade/facts/dnevnik-nablyudeniyi-za-redaktorami/).
 *   [Дневник наблюдений за переводчиками](http://booknik.ru/colonnade/facts/dnevnik-nablyudeniyi-za-perevodchikami/).
 *   [Англо-русский словарь ложных друзей переводчика](http://www.falsefriends.ru/ffslovar.htm).
@@ -9,8 +9,10 @@
 *   [Материалы о переводе](http://www.thinkaloud.ru/featureak.html) - сборник книг и статей о переводе и переводчиках.
     *   _[Advokat](http://adomatic.livejournal.com/) рекомендует книги Ланчикова и Бузаджи._
 *   [Несколько советов по переводу и редактированию субтитров](http://subs.com.ru/page.php?al=oformlenie_redakt_titrov).
+*   [So, You Want To Be A Translator?](http://sal.detailwoman.net/so-you-want-to-be-a-translator/)
 *   [On Translation](http://aesirsubs.wordpress.com/articles/on-translation/) и вдохновившая её [статья](http://matt-thorn.com/wordpress/?p=407) Мэтта Торна.
 *   [All About Honorifics](http://aesirsubs.wordpress.com/articles/all-about-honorifics/).
+*   [Как (не) стоит переводить Аниме](http://www.youtube.com/watch?v=rS-61tVrd-c&list=PL112DE456A22B09B8) (видео, в шести частях).
 
 ### Языки
 
@@ -25,7 +27,7 @@
     *   Учебники:  [пунктуация](http://gramota.ru/class/coach/punct/) и [орфография](http://gramota.ru/class/coach/tbgramota/).
     *   [Справочник по пунктуации](http://gramota.ru/spravka/punctum/).
 *   [Национальный корпус русского языка](http://ruscorpora.ru/search-main.html) - хорош если необходимо проверить употребимость словоформ и словосочетаний.
-*   [http://dic.academic.ru/](Академик.ru) - разнообразнейшие словари, энциклопедии и справочники.
+*   [Словари и энциклопедии на Академике](http://dic.academic.ru/) - разнообразнейшие словари, энциклопедии и справочники.
 *   [Свежий Взгляд online](http://quittance.ru/tautology.php) - ищет тавтологии в тексте.
 *   [Словарь эпитетов](http://epithets.academic.ru/) - полезен для поиска общеупотребимых словоформ и выражений.
 *   Словари русских синонимов: [jeck.ru](http://jeck.ru/tools/SynonymsDictionary/), [synonymizer.ru](http://www.synonymizer.ru/).
@@ -33,7 +35,7 @@
 #### Японский:
 
 *   [Kanji Converter](http://nihongo.j-talk.com/kanji/) - транслитератор и транскриптор кандзей в кану или ромадзи.
-*   [Japanese Language Resource Reviews](http://www.tofugu.com/japanese-resources/) - полезные ссылки.
+*   [Slavenica](http://slavenica.com/?s=ja) - ещё один транслитератор.
 *   WordReference: [Japanese Resources](http://forum.wordreference.com/showthread.php?t=787986).
 *   [Онлайн учебник японского языка](http://www.susi.ru/uchebnik/).
 *   /fl/ - [Японский](https://lurkmore.to/Fl#.D0.AF.D0.BF.D0.BE.D0.BD.D1.81.D0.BA.D0.B8.D0.B9).
@@ -43,23 +45,21 @@
     *   [Reading list](https://docs.google.com/spreadsheet/lv?key=0Agk2IH0ZXhn7dDNmSW1BVFU5dVgyOHkzWjU4b2l2dkE).
 *   /int/ - [Japanese](http://4chanint.wikia.com/wiki/Japanese).
 *   So you want to learn a language's [japanese](https://sites.google.com/site/soyouwanttolearnalanguage/japanese).
-*   [Slavenica](http://slavenica.com/?s=ja) Транслитератор Японского.
 
 ##### Словари
 
 *   [БЯРС](http://e-lib.ua/dic/) - Большой Японско-Русский Словарь.
 *   [Yakuru](http://yakuru.net/?lang=ru-RU) - русско-японский словарь.
-*   [ejlookup](http://acm.appmat.ru/cgi-bin/ejlookup) - может искать сразу по многим словарям _(работает с перебоями)_.
 *   [WWWJDIC](http://www.csse.monash.edu.au/%7Ejwb/cgi-bin/wwwjdic.cgi?1C) - кроме EDICT'a содержит много узкопрофильных словарей, постоянно обновляется.
-*   [Denshi Jisho](http://jisho.org/) - удобная онлайн оболочка для EDICT'a.
-*   [Каталог словарей по восточным языкам для Lingvo](http://www.vostokopedia.ru/index.php/%D0%9A%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%B3_%D1%81%D0%BB%D0%BE%D0%B2%D0%B0%D1%80%D0%B5%D0%B9_%D0%BF%D0%BE_%D0%B2%D0%BE%D1%81%D1%82%D0%BE%D1%87%D0%BD%D1%8B%D0%BC_%D1%8F%D0%B7%D1%8B%D0%BA%D0%B0%D0%BC_%D0%B4%D0%BB%D1%8F_Lingvo) _(слегка устарел)_.
+*   [Denshi Jisho](http://jisho.org/) - удобный онлайн-интерфейс для EDICT'a.
 *   [Yakusu.ru](http://yakusu.ru/) - словари, подстрочный переводчик.
 
 #### Английский:
 
 *   /fl/ - [Английский](https://lurkmore.to/Fl#.D0.90.D0.BD.D0.B3.D0.BB.D0.B8.D0.B9.D1.81.D0.BA.D0.B8.D0.B9).
-*   WordReference: [ Resources, links and frequently discussed topics (FAQ)](http://forum.wordreference.com/showthread.php?t=2092441).
+*   WordReference: [Resources, links and frequently discussed topics (FAQ)](http://forum.wordreference.com/showthread.php?t=2092441).
 *   [General Writing Resources](https://owl.english.purdue.edu/owl/section/1/).
+*   [The Elements of Style (revised by J.Cowan)](http://home.ccil.org/~cowan/style-revised.html).
 
 ##### Словари
 
@@ -70,37 +70,34 @@
 
 ### Фансаб
 
-*   Anime Fansub Documentary в пяти частях: [1](http://www.youtube.com/watch?v=IUYlqLlbix0), [2](http://www.youtube.com/watch?v=yoJ_BWQ9Kow), [3](http://www.youtube.com/watch?v=PFu9lh37X34), [4](http://www.youtube.com/watch?v=E8oYz1dP0-k), [5](http://www.youtube.com/watch?v=ED3HAEjKUl0).
-*   [Как (не) стоит переводить Аниме](http://www.youtube.com/watch?v=rS-61tVrd-c&list=PL112DE456A22B09B8).
+*   Anime Fansub Documentary: части [1](http://www.youtube.com/watch?v=IUYlqLlbix0), [2](http://www.youtube.com/watch?v=yoJ_BWQ9Kow), [3](http://www.youtube.com/watch?v=PFu9lh37X34), [4](http://www.youtube.com/watch?v=E8oYz1dP0-k), [5](http://www.youtube.com/watch?v=ED3HAEjKUl0).
 
 #### Aegisub
 
-*   [Manual](http://docs.aegisub.org/3.1/Main_Page/).
+*   [Manual](http://docs.aegisub.org/latest/).
 *   [Create drawings with ASSDraw](http://sweetkaraoke.pagesperso-orange.fr/Tutoriels_english/Tutoriel4_1e.html).
-*   [ASS Tags](http://docs.aegisub.org/3.1/ASS_Tags/).
+*   [ASS Tags](http://docs.aegisub.org/latest/ASS_Tags/).
 *   [SSA/ASS specs](http://matroska.org/technical/specs/subtitles/ssa.html).
+*   [Fansub Guides](http://unanimated.xtreemhost.com/guides.htm).
 
 ##### Тайпсет
-*   [Гайды и примеры](http://unanimated.xtreemhost.com/ts/index.htm).
+*   [Typesetting in Aegisub](http://unanimated.xtreemhost.com/ts/index.htm).
+*   Automation скрипты: [1](https://github.com/TypesettingCartel), [2](https://github.com/lyger/Aegisub_automation_scripts).
 
 ##### Тайминг
 
-*   [Операции с таймингом](http://docs.aegisub.org/3.1/Shift_Times/).
-*   [Karaoke Timing Tutorial](http://docs.aegisub.org/3.1/Karaoke_Timing_Tutorial/).
-*   [Тьюториал по таймингу](http://www.mod16.org/aegisub/timingtutorialimprovisation.mkv) _(видео)_.
-*   [Пример скоростного тайминга](http://www.mod16.org/aegisub/timing-fullspeed.mkv) _(видео)_.
+*   [Операции с таймингом](http://docs.aegisub.org/latest/Shift_Times/).
+*   [Karaoke Timing Tutorial](http://docs.aegisub.org/latest/Karaoke_Timing_Tutorial/).
+*   [Тьюториал по таймингу](http://www.mod16.org/aegisub/timingtutorialimprovisation.mkv) _(видео, dl)_.
+*   [Пример скоростного тайминга](http://www.mod16.org/aegisub/timing-fullspeed.mkv) _(видео, dl)_.
 *   [Doki Timing Guide](http://doki.co/support/doki-timing-guide/).
 *   [Сцентайминг](http://web.archive.org/web/20120106160136/http://anime-union.org/z0rc/2009/09/scentajming-wtf-why-how.html).
 
 ##### Караоке
 
-*   Karaoke Templater Tutorial: [1](http://docs.aegisub.org/3.1/Automation/Karaoke_Templater/Tutorial_1/) & [2](http://docs.aegisub.org/3.1/Automation/Karaoke_Templater/Tutorial_2/).
-*   [The inner workings of advanced karaoke effects.](http://www.animereactor.dk/aegisub/advanced-karaoke.txt)
-*   [Automation 4 karaskel.lua](http://docs.aegisub.org/3.1/Automation/Lua/Modules/karaskel.lua/).
-*   [How to learn making karaoke.](http://forum.aegisub.org/viewtopic.php?f=13&t=1566)
-*   [KaraTemplater Showcase.](http://forum.aegisub.org/viewtopic.php?f=13&t=1222)
-*   [Karaoke Effect with Aegisub Video Tutorial](http://grabtutorial.com/2010/03/05/karaoke-effect-with-aegisub-video-tutorial/) _(онлайн видео)_.
-*   [Karaoke tutorial - Aegisub](http://vimeo.com/2304228) _(онлайн видео)_.
+*   Karaoke Templater Tutorial: [1](http://docs.aegisub.org/latest/Automation/Karaoke_Templater/Tutorial_1/) & [2](http://docs.aegisub.org/latest/Automation/Karaoke_Templater/Tutorial_2/).
+*   [karaskel.lua](http://docs.aegisub.org/latest/Automation/Lua/Modules/karaskel.lua/).
+*   [How to learn making karaoke](http://forum.aegisub.org/viewtopic.php?f=13&t=1566).
 
 ### Сканлейт
 
