@@ -67,6 +67,7 @@
 *   [Мультитран](http://www.multitran.ru/) - набор словарей, пополняемых пользователями. Есть поиск по фразам.
 *   [OneLook Dictionary Search](http://www.onelook.com/) - поиск по огромному количеству английских словарей и энциклопедий.
 *   [WordNet](http://wordnetweb.princeton.edu/perl/webwn) - электронный словарь-тезаурус английского языка.
+*   The Free Dictionary's [Idioms and phrases](http://idioms.thefreedictionary.com/) & [Dictionary & Thesaurus](http://www.thefreedictionary.com/dictionary.htm).
 
 ### Фансаб
 
@@ -108,6 +109,7 @@
 *   Mangahelpers: [Tutorials & Workshops](http://mangahelpers.com/forum/forumdisplay.php/875-Tutorials-Workshops).
     *   [Manga Scanning + Editing Tutorials](http://mangahelpers.com/forum/showthread.php/5686-Manga-Scanning-Editing-Link-Dump).
     *   [Scanlation Tutorials Master list](http://mangahelpers.com/forum/showthread.php/66740-MH-Scanlation-Tutorials-Master-list).
+*   FWPA's [Font Guides](http://prettyanonymo.us/index.php/scanlation-resources/) & [Typesetting Guide](http://prettyanonymo.us/index.php/scanlation-resources/anonblacks-typesetting-guide/) _(больше для анлейта, но полезное всё равно есть)._
 
 #### Прочее
 
